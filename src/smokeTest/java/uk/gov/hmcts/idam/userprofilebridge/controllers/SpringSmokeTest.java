@@ -3,7 +3,7 @@ package uk.gov.hmcts.idam.userprofilebridge.controllers;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest(properties = "spring.datasource.url=jdbc:postgresql://localhost:1234/dummy")
+@SpringBootTest
 public class SpringSmokeTest {
 
     @Test
